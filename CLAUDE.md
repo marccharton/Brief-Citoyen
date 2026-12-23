@@ -5,11 +5,9 @@ Un sujet de politique française chaque matin de semaine, expliqué depuis les b
 
 ## Contexte privé : à lire en début de session
 
-Ce fichier est public : il ne contient que la partie technique. L'intention du projet, l'historique et les décisions sont dans le Google Drive pro de Marc (connecteur Google Drive) :
+Ce fichier est public : il ne contient que la partie technique. L'intention du projet, l'historique et les décisions sont dans le dossier du projet, sur le Google Drive de Marc (connecteur Google Drive) :
 
-- Document à lire en premier : `Outils / Claude / Mémoire globale / Dépôt · Brief-Citoyen / contexte-brief-citoyen.md` (remplace l'ancien Google Doc « Contexte : Brief citoyen », figé au 28/10/2026)
-- Puis, pour le contexte général de Marc : `Outils / Claude / Mémoire globale / memoire-globale.md`, copie de sa mémoire Claude régénérée chaque nuit
-- Convention générale : `Outils / Claude / Lisez-moi : organisation du contexte Claude`
+- Document à lire en premier : `Projets / Brief Citoyen / contexte-brief-citoyen.md`
 
 Si le connecteur Drive n'est pas disponible, le signaler à Marc avant de prendre une décision éditoriale.
 
